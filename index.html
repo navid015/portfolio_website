@@ -150,6 +150,7 @@
     font-weight: 400; letter-spacing: 0.06em;
     text-decoration: none; transition: all 0.25s ease;
     cursor: none;
+    border: none;
   }
   .btn-primary {
     background: var(--accent); color: var(--bg);
@@ -244,13 +245,24 @@
   .about-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 4rem; align-items: center; }
   .about-text p { font-size: 1.05rem; line-height: 1.85; color: #94a3b8; margin-bottom: 1rem; }
   .about-text p strong { color: var(--text); }
+  .cert-section {
+    margin-top: 2rem;
+  }
   .cert-badge {
     display: inline-flex; align-items: center; gap: 0.6rem;
-    padding: 0.6rem 1.2rem; margin-top: 1.5rem;
+    padding: 0.6rem 1.2rem;
     background: linear-gradient(135deg, rgba(56,189,248,0.1), rgba(129,140,248,0.1));
     border: 1px solid rgba(129,140,248,0.3);
     border-radius: 0.5rem;
     font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent2);
+    text-decoration: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+  }
+  .cert-badge:hover {
+    background: linear-gradient(135deg, rgba(56,189,248,0.2), rgba(129,140,248,0.2));
+    border-color: rgba(129,140,248,0.6);
+    transform: translateY(-2px);
   }
 
   .skills-grid { display: flex; flex-direction: column; gap: 1.2rem; }
@@ -483,7 +495,9 @@
       <p>I'm an AI/ML Engineer with an <strong>MSc. in Informatics (GPA: 4.0)</strong> from the University of Louisiana at Lafayette, specializing in agentic systems and retrieval-augmented generation.</p>
       <p>I design and ship <strong>multi-agent platforms</strong> using OpenAI Agents SDK, LangGraph, and CrewAI — with measurable evaluation benchmarks and full-stack deployment pipelines.</p>
       <p>My focus is on building LLM applications that don't just demo well but actually <strong>work in production</strong> — observable, tested, and reliable.</p>
-      <div class="cert-badge">🏅 NVIDIA-Certified Associate: Generative AI LLMs</div>
+      <div class="cert-section">
+        <a href="https://www.credly.com/badges/c059051f-92a3-4006-a18a-1c74cab58dd3/linked_in_profile" target="_blank" class="cert-badge">🏅 NVIDIA-Certified Associate: Generative AI LLMs ↗</a>
+      </div>
     </div>
     <div class="skills-grid reveal">
       <div class="skill-group">
@@ -578,15 +592,15 @@
 
     <div class="project-card reveal">
       <div class="project-num">01 / 04</div>
-      <div class="project-metric">4-Agent Pipeline</div>
-      <h3 class="project-title">ML Engineer Agent with CrewAI</h3>
-      <p class="project-desc">A 4-agent CrewAI pipeline (Planner → Preprocessor → Modeler → Reviewer) that autonomously plans, executes, and audits end-to-end regression workflows — supporting 15 model types with one-click artifact generation.</p>
+      <div class="project-metric">8-Agent Pipeline</div>
+      <h3 class="project-title">Agentic Regression Analysis — 8 Agents, 1 Pipeline</h3>
+      <p class="project-desc">Built an end-to-end agentic regression analysis platform using CrewAI and Gradio, where 8 specialized AI agents collaborate to profile datasets, train and rank up to 11 regression models with cross-validation, and produce plain-language reports with full reproducibility.</p>
       <div class="project-stack">
-        <span class="stack-tag">CrewAI</span><span class="stack-tag">OpenAI API</span>
-        <span class="stack-tag">Gradio</span><span class="stack-tag">Scikit-learn</span>
-        <span class="stack-tag">Pandas</span>
+        <span class="stack-tag">CrewAI</span><span class="stack-tag">Python</span>
+        <span class="stack-tag">Scikit-learn</span><span class="stack-tag">XGBoost</span>
+        <span class="stack-tag">Gradio</span><span class="stack-tag">Pandas</span>
       </div>
-      <a href="https://huggingface.co/spaces/navid015/CrewAI_ML_Engineer_Agent_for_End_to_End_Regression_Modeling" target="_blank" class="project-link">Live Demo ↗</a>
+      <a href="https://huggingface.co/spaces/navid015/Agentic_Regression_Analysis_8_Agents_1_Pipeline" target="_blank" class="project-link">Live Demo ↗</a>
     </div>
 
     <div class="project-card reveal">
